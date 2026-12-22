@@ -21,6 +21,13 @@
       ]
     },
     {
+      "description": "Review coupled Bundler lockfile changes together",
+      "matchManagers": [
+        "bundler"
+      ],
+      "automerge": false
+    },
+    {
       "extends": [
         "github>damacus/renovate-config:manualDigestUpdates"
       ],
