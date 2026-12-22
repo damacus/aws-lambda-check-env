@@ -3,12 +3,12 @@ name: Check
 "on": [push]
 
 env:
-  RUBY_VERSION: 3.1.2
+  RUBY_VERSION: '3.1'
   SHELL: "/bin/bash"
 
 jobs:
   lint:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608 # v4
       - uses: ruby/setup-ruby@v1
@@ -22,7 +22,7 @@ jobs:
         run: bundle exec rubocop
 
   unit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608 # v4
       - uses: ruby/setup-ruby@v1
