@@ -9,7 +9,7 @@ GEM
     ast (2.4.3)
     bump (0.10.0)
     diff-lcs (1.6.2)
-    json (2.21.2)
+    json (3.3.2)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     parallel (1.28.0)
@@ -49,10 +49,13 @@ GEM
       parser (>= 3.3.7.2)
       prism (>= 1.7)
       racc
-    rubocop-rspec (2.15.0)
-      rubocop (~> 1.33)
+    rubocop-rspec (3.11.0)
+      lint_roller (~> 1.1)
+      rubocop (~> 1.92)
     ruby-progressbar (1.13.0)
-    unicode-display_width (2.6.0)
+    unicode-display_width (3.3.0)
+      unicode-emoji (~> 4.3)
+    unicode-emoji (4.3.0)
 
 PLATFORMS
   x86_64-darwin-21
@@ -63,7 +66,7 @@ DEPENDENCIES
   bump (~> 0.10)
   rspec (~> 3)
   rubocop (~> 1)
-  rubocop-rspec (~> 2)
+  rubocop-rspec (~> 3)
 
 BUNDLED WITH
    2.3.7
